@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="kanalearnapp.client/kanalearnapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="KanaLearnApp.Server/KanaLearnApp.Server.csproj" />
+</Solution>
