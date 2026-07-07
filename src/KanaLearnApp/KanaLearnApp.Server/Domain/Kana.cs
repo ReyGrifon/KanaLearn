@@ -9,11 +9,11 @@ namespace KanaLearnApp.Server.Domain
         public string Romaji { get; private set; }
         public KanaType Type { get; private set; }
         public KanaGroup Group { get; private set; }
-        private Kana()
+        public Kana()
         {
         }
 
-        public Kana(string character, string romaji, KanaType type, KanaGroup group, int displayOrder)
+        public Kana(int id, string character, string romaji, KanaType type, KanaGroup group)
         {
             if (string.IsNullOrWhiteSpace(character))
             {
@@ -25,11 +25,7 @@ namespace KanaLearnApp.Server.Domain
                 throw new ArgumentException("Romaji is required.", nameof(romaji));
             }
 
-            if (displayOrder <= 0)
-            {
-                throw new ArgumentOutOfRangeException(nameof(displayOrder), "Display order must be greater than zero.");
-            }
-
+            Id = id;
             Character = character.Trim();
             Romaji = romaji.Trim().ToLowerInvariant();
             Type = type;
