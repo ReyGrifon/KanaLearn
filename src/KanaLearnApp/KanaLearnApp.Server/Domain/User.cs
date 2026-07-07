@@ -2,13 +2,13 @@
 {
     public class User
     {
-        public Guid Id { get; private set; }
+        public Guid Id { get; set; }
 
-        public DateTime CreatedAtUtc { get; private set; }
+        public DateTime CreatedAtUtc { get; set; }
 
-        public DateTime LastSeenAtUtc { get; private set; }
+        public DateTime LastSeenAtUtc { get; set; }
         public ICollection<UserKanaStatistic> KanaStatistics { get; private set; } = new List<UserKanaStatistic>();
-        private User()
+        public User()
         {
         }
 
