@@ -1,7 +1,5 @@
-﻿using KanaLearnApp.Server.Domain;
-using Microsoft.AspNetCore.Http;
+﻿using KanaLearnApp.Server.Services;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace KanaLearnApp.Server.Controllers
 {
@@ -9,27 +7,16 @@ namespace KanaLearnApp.Server.Controllers
     [Route("[controller]")]
     public class UserController : Controller
     {
-        private readonly ApplicationContext _context;
+        private readonly UserService _userService;
 
-        public UserController(ApplicationContext context)
+        public UserController(UserService userService)
         {
-            _context = context;
+            _userService = userService;
         }
         [HttpPost]
-        public IActionResult CreateUser()
+        public async Task<IActionResult> CreateUser()
         {
-            var user = new User
-            {
-                Id = Guid.NewGuid(),
-                CreatedAtUtc = DateTime.UtcNow,
-                LastSeenAtUtc = DateTime.UtcNow
-            };
-
-            _context.Users.Add(user);
-
-            _context.SaveChanges();
-
-            return Ok(user.Id);
+            return Ok(await _userService.CreateUserAsync());
         }
     }
 }

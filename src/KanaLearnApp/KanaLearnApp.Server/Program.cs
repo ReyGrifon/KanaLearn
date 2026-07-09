@@ -1,4 +1,5 @@
 using KanaLearnApp.Server;
+using KanaLearnApp.Server.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -14,6 +15,11 @@ builder.Services.AddOpenApi();
 builder.Services.AddDbContext<ApplicationContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
 
+// Register application services
+builder.Services.AddScoped<UserService>();
+builder.Services.AddScoped<KanaService>();
+builder.Services.AddScoped<TrainingService>();
+
 var app = builder.Build();
 
 app.UseDefaultFiles();
@@ -24,11 +30,7 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
     app.UseSwagger();
-    app.UseSwaggerUI(c =>
-    {
-        c.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
-        c.RoutePrefix = "swagger"; // можно опустить, т.к. это значение по умолчанию
-    });
+    app.UseSwaggerUI();
 
 }
 
