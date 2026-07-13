@@ -46,737 +46,737 @@ namespace KanaLearnApp.Server.Migrations
                         {
                             Id = 1,
                             Character = "あ",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "a",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 2,
                             Character = "い",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "i",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 3,
                             Character = "う",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "u",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 4,
                             Character = "え",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "e",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 5,
                             Character = "お",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "o",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 6,
                             Character = "か",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ka",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 7,
                             Character = "き",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ki",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 8,
                             Character = "く",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ku",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 9,
                             Character = "け",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ke",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 10,
                             Character = "こ",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ko",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 11,
                             Character = "さ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "sa",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 12,
                             Character = "し",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "shi",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 13,
                             Character = "す",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "su",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 14,
                             Character = "せ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "se",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 15,
                             Character = "そ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "so",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 16,
                             Character = "た",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "ta",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 17,
                             Character = "ち",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "chi",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 18,
                             Character = "つ",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "tsu",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 19,
                             Character = "て",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "te",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 20,
                             Character = "と",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "to",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 21,
                             Character = "な",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "na",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 22,
                             Character = "に",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "ni",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 23,
                             Character = "ぬ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "nu",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 24,
                             Character = "ね",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "ne",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 25,
                             Character = "の",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "no",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 26,
                             Character = "は",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "ha",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 27,
                             Character = "ひ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "hi",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 28,
                             Character = "ふ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "fu",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 29,
                             Character = "へ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "he",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 30,
                             Character = "ほ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "ho",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 31,
                             Character = "ま",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "ma",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 32,
                             Character = "み",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mi",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 33,
                             Character = "む",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mu",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 34,
                             Character = "め",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "me",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 35,
                             Character = "も",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mo",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 36,
                             Character = "や",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "ya",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 37,
                             Character = "ゆ",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "yu",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 38,
                             Character = "よ",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "yo",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 39,
                             Character = "ら",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ra",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 40,
                             Character = "り",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ri",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 41,
                             Character = "る",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ru",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 42,
                             Character = "れ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "re",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 43,
                             Character = "ろ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ro",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 44,
                             Character = "わ",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "wa",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 45,
                             Character = "を",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "wo",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 46,
                             Character = "ん",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "n",
-                            Type = 1
+                            Type = 0
                         },
                         new
                         {
                             Id = 101,
                             Character = "ア",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "a",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 102,
                             Character = "イ",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "i",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 103,
                             Character = "ウ",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "u",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 104,
                             Character = "エ",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "e",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 105,
                             Character = "オ",
-                            Group = 1,
+                            Group = 0,
                             Romaji = "o",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 106,
                             Character = "カ",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ka",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 107,
                             Character = "キ",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ki",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 108,
                             Character = "ク",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ku",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 109,
                             Character = "ケ",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ke",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 110,
                             Character = "コ",
-                            Group = 2,
+                            Group = 1,
                             Romaji = "ko",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 111,
                             Character = "サ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "sa",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 112,
                             Character = "シ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "shi",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 113,
                             Character = "ス",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "su",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 114,
                             Character = "セ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "se",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 115,
                             Character = "ソ",
-                            Group = 3,
+                            Group = 2,
                             Romaji = "so",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 116,
                             Character = "タ",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "ta",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 117,
                             Character = "チ",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "chi",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 118,
                             Character = "ツ",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "tsu",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 119,
                             Character = "テ",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "te",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 120,
                             Character = "ト",
-                            Group = 4,
+                            Group = 3,
                             Romaji = "to",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 121,
                             Character = "ナ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "na",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 122,
                             Character = "ニ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "ni",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 123,
                             Character = "ヌ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "nu",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 124,
                             Character = "ネ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "ne",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 125,
                             Character = "ノ",
-                            Group = 5,
+                            Group = 4,
                             Romaji = "no",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 126,
                             Character = "ハ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "ha",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 127,
                             Character = "ヒ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "hi",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 128,
                             Character = "フ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "fu",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 129,
                             Character = "ヘ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "he",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 130,
                             Character = "ホ",
-                            Group = 6,
+                            Group = 5,
                             Romaji = "ho",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 131,
                             Character = "マ",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "ma",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 132,
                             Character = "ミ",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mi",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 133,
                             Character = "ム",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mu",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 134,
                             Character = "メ",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "me",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 135,
                             Character = "モ",
-                            Group = 7,
+                            Group = 6,
                             Romaji = "mo",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 136,
                             Character = "ヤ",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "ya",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 137,
                             Character = "ユ",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "yu",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 138,
                             Character = "ヨ",
-                            Group = 8,
+                            Group = 7,
                             Romaji = "yo",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 139,
                             Character = "ラ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ra",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 140,
                             Character = "リ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ri",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 141,
                             Character = "ル",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ru",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 142,
                             Character = "レ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "re",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 143,
                             Character = "ロ",
-                            Group = 9,
+                            Group = 8,
                             Romaji = "ro",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 144,
                             Character = "ワ",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "wa",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 145,
                             Character = "ヲ",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "wo",
-                            Type = 2
+                            Type = 1
                         },
                         new
                         {
                             Id = 146,
                             Character = "ン",
-                            Group = 10,
+                            Group = 9,
                             Romaji = "n",
-                            Type = 2
+                            Type = 1
                         });
                 });
 

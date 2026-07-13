@@ -17,10 +17,9 @@ namespace KanaLearnApp.Server.Controllers
         }
 
         [HttpGet]
-        public IActionResult GetAll()
+        public async Task<IActionResult> GetAll()
         {
-
-            return Ok(_kanaService.GetAllKanaAsync());
+            return Ok(await _kanaService.GetAllKanaAsync());
         }
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(int id)
@@ -53,7 +52,7 @@ namespace KanaLearnApp.Server.Controllers
             return Ok(kana);
         }
         [HttpGet("filter")]
-        public async Task<IActionResult> Filter(KanaType type, KanaGroup group)
+        public async Task<IActionResult> Filter([FromQuery]List<KanaType> type, [FromQuery]List<KanaGroup> group)
         {
             var kanaList = await _kanaService.GetKanaByFilterAsync(type, group);
             if (kanaList == null || !kanaList.Any())

@@ -2,6 +2,6 @@
 
     public enum KanaType
     {
-        Hiragana = 1,
-        Katakana = 2
+        Hiragana,
+        Katakana
     }
