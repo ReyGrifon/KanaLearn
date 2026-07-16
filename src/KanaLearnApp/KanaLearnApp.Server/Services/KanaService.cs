@@ -22,11 +22,18 @@ namespace KanaLearnApp.Server.Services
         {
             return await _context.Kana.FindAsync(new object[] { id }, cancellationToken);
         }
-        public async Task<List<Kana>> GetKanaByFilterAsync(List<KanaType> type, List<KanaGroup> group, CancellationToken cancellationToken = default)
+        public async Task<List<KanaTrainingDto>> GetKanaByFilterAsync(
+            List<KanaType> types, List<KanaGroup> groups,
+            CancellationToken cancellationToken = default)
         {
             return await _context.Kana
                 .AsNoTracking()
-                .Where(k => type.Contains(k.Type) && group.Contains(k.Group))
+                .Where(k => types.Contains(k.Type) && groups.Contains(k.Group))
+                .Select(k => new KanaTrainingDto
+                {
+                    Id = k.Id,
+                    Character = k.Character
+                })
                 .ToListAsync(cancellationToken);
         }
         public async Task<List<Kana>> GetKanaByGroupAsync(KanaGroup kanaGroup, CancellationToken cancellationToken = default)
