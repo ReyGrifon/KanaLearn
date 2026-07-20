@@ -1,30 +1,39 @@
-import { useEffect, useState } from 'react';
-import { getAllKana } from './api/KanaApi';
-import type { Kana } from './types/Kana';
+import { useTrainingSession } from './hooks/useTrainingSession';
+import { SetupScreen } from './SetupScreen';
+import { TrainingScreen } from './TrainingScreen';
+import { SessionSummary } from './SessionSummary';
 
 function App() {
-    const [kana, setKana] = useState<Kana[]>([]);
-    const [error, setError] = useState<string | null>(null);
+    const session = useTrainingSession();
 
-    useEffect(() => {
-        getAllKana()
-            .then((data) => {
-                if (!Array.isArray(data)) {
-                    throw new Error('Expected array, got: ' + JSON.stringify(data));
-                }
-                setKana(data);
-            })
-            .catch((err) => setError(err.message));
-    }, []);
+    if (session.phase === 'setup' || session.phase === 'loading') {
+        return (
+            <SetupScreen
+                selectedTypes={session.selectedTypes}
+                selectedGroups={session.selectedGroups}
+                error={session.error}
+                onToggleType={session.toggleType}
+                onToggleGroup={session.toggleGroup}
+                onStart={session.startSession}
+            />
+        );
+    }
 
-    if (error) return <div>Error: {error}</div>;
+    if (session.phase === 'playing' || session.phase === 'checking') {
+        return (
+            <TrainingScreen
+                currentKana={session.currentKana}
+                phase={session.phase}
+                lastResult={session.lastResult}
+                score={session.score}
+                onSubmit={session.submitAnswer}
+                onNext={session.nextKana}
+                onStop={session.stopSession}
+            />
+        );
+    }
 
-    return (
-        <div>
-            <h1>Kana count: {kana.length}</h1>
-            <pre>{JSON.stringify(kana.slice(0, 3), null, 2)}</pre>
-        </div>
-    );
+    return <SessionSummary score={session.score} onRestart={session.restart} />;
 }
 
 export default App;

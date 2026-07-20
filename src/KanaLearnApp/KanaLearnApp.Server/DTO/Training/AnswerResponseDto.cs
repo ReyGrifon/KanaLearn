@@ -2,7 +2,7 @@
 {
     public class AnswerResponseDto
     {
-        public bool Correct { get; set; }
-        public string CorrectAnswer { get; set; } = string.Empty;
+        public bool isCorrect { get; set; }
+        public string correctAnswer { get; set; } = string.Empty;
     }
 }

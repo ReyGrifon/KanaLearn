@@ -1,7 +1,7 @@
 
 export interface AnswerRequest {
     kanaId: number;
-    userAnswer: string;
+    Answer: string;
 }
 
 export interface AnswerResult {

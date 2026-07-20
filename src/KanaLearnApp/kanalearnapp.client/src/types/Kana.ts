@@ -1,8 +1,6 @@
-export interface Kana {
+export interface KanaTraining {
     id: number;
     character: string;
-    type: typeof KanaType;
-    group: typeof KanaGroup;
 }
 export const KanaType = {
     Hiragana: 'Hiragana',

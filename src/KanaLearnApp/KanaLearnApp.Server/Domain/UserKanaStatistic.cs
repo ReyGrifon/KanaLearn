@@ -26,10 +26,6 @@
 
         public UserKanaStatistic(Guid userId, int kanaId)
         {
-            if (userId == Guid.Empty)
-            {
-                throw new ArgumentException("User id is required.", nameof(userId));
-            }
 
             if (kanaId <= 0)
             {

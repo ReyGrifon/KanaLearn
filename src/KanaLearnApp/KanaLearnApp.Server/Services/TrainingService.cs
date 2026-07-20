@@ -24,24 +24,12 @@ namespace KanaLearnApp.Server.Services
             }
 
             var userAnswer = (request.Answer ?? string.Empty).Trim().ToLowerInvariant();
-            var correct = string.Equals(userAnswer, kana.Romaji, StringComparison.Ordinal);
-
-            var stat = await _context.KanaStatistic
-                .FirstOrDefaultAsync(s => s.UserId == request.UserId && s.KanaId == request.KanaId, cancellationToken);
-
-            if (stat == null)
-            {
-                stat = new UserKanaStatistic(request.UserId, request.KanaId);
-                _context.KanaStatistic.Add(stat);
-            }
-            stat.RegisterAnswer(correct, 0, DateTime.UtcNow);
-
-            await _context.SaveChangesAsync(cancellationToken);
+            var correct = string.Equals(request.Answer, kana.Romaji, StringComparison.OrdinalIgnoreCase);
 
             return new AnswerResponseDto
             {
-                Correct = correct,
-                CorrectAnswer = kana.Romaji
+                isCorrect = correct,
+                correctAnswer = kana.Romaji
             };
         }
     }
